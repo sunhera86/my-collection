@@ -1,0 +1,110 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6f4;
+  color: #1c2b24;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 { color: #0b6b4a; margin-top: 8px; }
+
+/* navbar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #0b6b4a;
+}
+.brand { color: #fff; font-weight: bold; font-size: 18px; }
+.nav-links { display: flex; gap: 6px; }
+.nav-link {
+  color: #d8efe5;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.nav-link:hover { background: rgba(255, 255, 255, 0.15); }
+.nav-link.active { background: #fff; color: #0b6b4a; font-weight: bold; }
+
+/* buttons */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  background: #0b6b4a;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.btn:hover { background: #084f37; }
+
+/* search + counts */
+.search {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #b9cfc5;
+  border-radius: 6px;
+}
+.search:focus { outline: none; border-color: #0b6b4a; }
+.count { color: #55655d; }
+.count-big { font-size: 20px; font-weight: bold; }
+.message {
+  padding: 12px;
+  background: #fff3cd;
+  border-radius: 6px;
+}
+
+/* cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: #fff;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #dbe5df;
+  overflow-wrap: anywhere;
+}
+.card h3 { margin: 8px 0 4px; }
+.card p { margin: 0; color: #55655d; }
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 2px 8px;
+  background: #d8efe5;
+  color: #0b6b4a;
+  border-radius: 10px;
+}
+
+/* detail + about */
+.fields {
+  list-style: none;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #dbe5df;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.fields li { padding: 4px 0; }
+
+/* small screens (375px) */
+@media (max-width: 480px) {
+  .container { padding: 12px; }
+  h1 { font-size: 24px; }
+  .grid { grid-template-columns: 1fr; }
+  .navbar { flex-direction: column; align-items: flex-start; }
+}
